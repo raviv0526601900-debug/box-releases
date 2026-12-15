@@ -1,0 +1,22 @@
+{
+  "version": "1.8.9",
+  "notes": "הודעה קולית מהרשתות מגיעה כהקלטה ולא כשורת טקסט, וידאו מוזרם משוחזר מהחתיכות שלו, ושיחת וידאו או שיחה קולית בוואטסאפ נשארת בתוך BOX במקום לפתוח את אפליקציית וואטסאפ. בנוסף: סביבת עבודה יכולה לקבל שמות, תפריט, תוספים ודשבורד משלה, והתפריט מדבר בשפת העסק.",
+  "mandatory": false,
+  "downloads": {
+    "darwin": {
+      "url": "https://erouzujskdygueenktrm.supabase.co/storage/v1/object/public/uploads/desktop/BOX-1.8.9-mac.zip",
+      "sha256": "b48573378911c2cd2c4ee965aa1a2b38d5f492316dc421f14fe0f15d253b16a1",
+      "size": 57850464
+    },
+    "darwin-arm64": {
+      "url": "https://erouzujskdygueenktrm.supabase.co/storage/v1/object/public/uploads/desktop/BOX-1.8.9-mac.zip",
+      "sha256": "b48573378911c2cd2c4ee965aa1a2b38d5f492316dc421f14fe0f15d253b16a1",
+      "size": 57850464
+    },
+    "darwin-x64": {
+      "url": "https://erouzujskdygueenktrm.supabase.co/storage/v1/object/public/uploads/desktop/BOX-1.8.9-mac.zip",
+      "sha256": "b48573378911c2cd2c4ee965aa1a2b38d5f492316dc421f14fe0f15d253b16a1",
+      "size": 57850464
+    }
+  }
+}

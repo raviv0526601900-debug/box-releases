@@ -1,22 +1,22 @@
 {
-  "version": "1.8.10",
-  "notes": "שיחת וידאו או שיחה קולית בוואטסאפ מתחילה מתוך BOX ונשארת בסיידבר, הודעה קולית מהרשתות מגיעה כהקלטה, ווידאו מוזרם משוחזר.",
+  "version": "1.8.11",
+  "notes": "שיחת וידאו או קולית בוואטסאפ מחכה שהשיחה תהיה על המסך לפני שהיא מחייגת, ווטסאפ מפסיקה לבקש הרשאת התראות שאי אפשר לתת לה.",
   "mandatory": false,
   "downloads": {
     "darwin": {
-      "url": "https://erouzujskdygueenktrm.supabase.co/storage/v1/object/public/uploads/desktop/BOX-1.8.10-mac.zip",
-      "sha256": "b94fadbcee82c6b3decf410ae47d84d1a64f344c7d16b4c5868dc081f64d3e38",
-      "size": 57852699
+      "url": "https://erouzujskdygueenktrm.supabase.co/storage/v1/object/public/uploads/desktop/BOX-1.8.11-mac.zip",
+      "sha256": "8da7229e2f7cc7e4401cb786cebbffb9c2017bf5c7b3d1a9941d0c70b7a90a67",
+      "size": 57854615
     },
     "darwin-arm64": {
-      "url": "https://erouzujskdygueenktrm.supabase.co/storage/v1/object/public/uploads/desktop/BOX-1.8.10-mac.zip",
-      "sha256": "b94fadbcee82c6b3decf410ae47d84d1a64f344c7d16b4c5868dc081f64d3e38",
-      "size": 57852699
+      "url": "https://erouzujskdygueenktrm.supabase.co/storage/v1/object/public/uploads/desktop/BOX-1.8.11-mac.zip",
+      "sha256": "8da7229e2f7cc7e4401cb786cebbffb9c2017bf5c7b3d1a9941d0c70b7a90a67",
+      "size": 57854615
     },
     "darwin-x64": {
-      "url": "https://erouzujskdygueenktrm.supabase.co/storage/v1/object/public/uploads/desktop/BOX-1.8.10-mac.zip",
-      "sha256": "b94fadbcee82c6b3decf410ae47d84d1a64f344c7d16b4c5868dc081f64d3e38",
-      "size": 57852699
+      "url": "https://erouzujskdygueenktrm.supabase.co/storage/v1/object/public/uploads/desktop/BOX-1.8.11-mac.zip",
+      "sha256": "8da7229e2f7cc7e4401cb786cebbffb9c2017bf5c7b3d1a9941d0c70b7a90a67",
+      "size": 57854615
     }
   }
 }
